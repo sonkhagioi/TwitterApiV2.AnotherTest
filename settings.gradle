@@ -1,0 +1,26 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+    versionCatalogs {
+        libs {
+            library('okhttp', 'com.squareup.okhttp3:okhttp:4.11.0')
+            library('okhttp-logging', 'com.squareup.okhttp3:logging-interceptor:4.11.0')
+            library('okio', 'com.squareup.okio:okio:3.5.0')
+        }
+    }
+}
+
+rootProject.name = 'TwitterApiV2'
+include ':app'
+include ':twitterapi'

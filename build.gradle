@@ -1,0 +1,22 @@
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.1.3'
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+        // Add jcenter() for older dependencies if needed
+        jcenter()
+    }
+}
+
+tasks.register('clean') {
+    delete rootProject.buildDir
+}
